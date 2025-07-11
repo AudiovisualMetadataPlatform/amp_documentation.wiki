@@ -1,0 +1,53 @@
+name,description,actionType,tarGETType,httpMethod,urlPattern,configurable,comments
+create unit,create a new unit,Create,Unit,POST,/units,FALSE,Only the administrator role can create new units. This is a hardcoded permissions and cannot be configured.
+view unit,list units or view details of a unit,Read,Unit,GET,/units/{id},TRUE,
+edit unit,edit metadata of a unit,Update,Unit,PATCH,/units/{id},TRUE,
+delete unit,delete a unit and all its associated data,Delete,Unit,DELETE,/units/{id},FALSE,Only the administrator role can delete units. This is a hardcoded permissions and cannot be configured.
+create collection,create a new collection under a unit,Create,Collection,POST,/collections,TRUE,
+view collection,list/query collections or view details of a collection,Read,Collection,GET,/collections/{id},TRUE,
+edit collection,edit metadata of a collection,Update,Collection,PATCH,/collections/{id},TRUE,
+activate collection,activate/deactivate a collection and its associated data,Activate,Collection,POST,/collections/{id}/activate,TRUE,
+delete collection,delete a collection and all its associated data,Delete,Collection,DELETE,/collections/{id},TRUE,
+create item,create an item under a collection,Create,Item,POST,/items,TRUE,
+view item,list/query items or view details of an item,Read,Item,GET,/items/{id},TRUE,
+edit item,edit metadata of an item,Update,Item,PATCH,/items/{id},TRUE,
+delete item,delete an item and all its associated data,Delete,Item,DELETE,/items/{id},TRUE,
+add content file,add a new primaryfile to an item,Create,Primaryfile,POST,/items/{id}/addPrimaryfile,TRUE,
+view content file,list/query primaryfiles or view details of a primaryfile,Read,Primaryfile,GET,/primaryfiles/{id},TRUE,
+play  content file,play the media file of a primaryfile,Read,Primaryfile_Media,GET,/primaryfiles/{id}/media,TRUE,
+edit content file,edit metadata of a primaryfile,Update,Primaryfile,PATCH,/primaryfiles/{id},TRUE,
+delete  content file,delete a primaryfile and all its associated data,Delete,Primaryfile,DELETE,/primaryfiles/{id},TRUE,
+add supplement,add a new supplement to a unit/collection/item/primaryfile,Create,Supplement,POST,/[units|collections|items|primaryfiles]/{id}/addSupplement,TRUE,
+view supplement,list/query supplements or view details of a supplement,Read,Supplement,GET,/supplements/{id},TRUE,
+edit supplement,edit metadata of a supplement,Update,Supplement,PATCH,/supplements/{id},TRUE,
+move supplement,move a unit/collection/item/primaryfile supplement to another parent,Move,Supplement,POST,/[units|collections|items|primaryfiles]/{id}/moveSupplement,TRUE,
+delete  supplement,delete a supplement and all its associated data,Delete,Supplement,DELETE,/supplements/{id},TRUE,
+run unrestricted workflow,run unrestricted workflow on selected files,Create,WorkflowResult,POST,/jobs/submit*,TRUE,
+run restricted workflow,run restricted workflow on selected files,Create,WorkflowResult_Restricted,POST,/jobs/submit*/restricted,TRUE,
+view workflow result,list/query/export workflow results,Read,WorkflowResult,GET,/workflow-results/[query|intermediate/*],TRUE,
+view workflow result output,view content of workflow results output file,Read,WorkflowResult_Output,GET,/workflow-results/{id}/output,TRUE,
+edit workflow result,edit workflow result output name/alias and/or final status,Update,WorkflowResult,PATCH,/workflow-results/{id},TRUE,
+delete workflow result,delete a workflow result from dashboard and Galaxy,Delete,WorkflowResult,DELETE,/workflow-results/{id},TRUE,
+create workflow,create a new workflow,Create,Workflow,POST,/workflows/create,TRUE,
+view workflow,list/query workflows or view details of a workflow,Read,Workflow,GET,/workflows/{id},TRUE,
+edit workflow,edit metadata and/or structure of a workflow,Update,Workflow,POST,/workflows/{id}/edit*,TRUE,
+restrict workflow,set/unset access restrictions on a workflow,Restrict,Workflow,POST,/workflows/{id}/restrict,TRUE,
+delete workflow,delete a workflow and all its associated data,Delete,Workflow,DELETE,/workflows/{id},TRUE,
+create bundle,create a bundle containing primaryfiles,Create,Bundle,POST,/bundles,TRUE,
+view bundle,list/query bundles,Read,Bundle,GET,/bundles/search,TRUE,
+edit bundle,update name/description or primaryfiles of a bundle,Update,Bundle,PATCH,/bundles/{bundleId},TRUE,
+delete bundle,delete a bundle (but not the primaryfiles contained),Delete,Bundle,DELETE,/bundles/{bundleId},TRUE,
+ingest batch,run batch ingest process to create content data,Create,Batch,POST,/batch/ingest,TRUE,
+retrieve bag,retrieve bag contents at various levels,Read,Bag,GET,/bags/units|collections|items|primaryfiles/{id},TRUE,"Deliver bag and retrieve bag permissions must both be enabled in order for Deliverables page to work, even though retrieve bag only affects back-end functionality. Deliver bag must be turned on for the Deliverables page to show in the navigation bar."
+deliver bag,deliver bag contents to Avalon at various levels,Create,Bag,POST,/deliver/avalon/[collections|items]/{id},TRUE,
+run evaluation,run MGM evaluation tests,Create,MgmEvaluationTest,POST,/mgm*,TRUE,
+view evaluation,list/view/visualize MGM evaluation tools/tests/results,Read,MgmEvaluationTest,GET,/mgm*,TRUE,"Run evaluation and view evaluation permissions must both be enabled for the MGM Evaluation tool to work, even though the front-end does not enable a view-only level of access (the back-end requires the view evaluation permission to be on). Run evaluation must be turned on for the MGM Evaluation page to show in the navigation bar."
+view user,list or view details of users other than self (the current user),Read,AmpUser,GET,/users/[id|active],FALSE,
+approve user,approve/reject user account registration,Update,AmpUser,POST,/account/[approve|reject],FALSE,
+view permission,list/view role_action permission configuration,Read,Role,GET,/roles/config,TRUE,
+config global permission,config permission settings on actions for global roles,Update,Role,POST,/roles/config,FALSE,Only the administrator role can create configure permissions for global roles. This is a hardcoded permissions and cannot be configured.
+config unit permission,config permission settings on actions for unit-scope roles,Update,Role_Unit,POST,/roles/config?unitId=,FALSE,Only administrators and unit managers can configure permissions for unit roles. This is a hardcoded permission and cannot be configured.
+view role assignment,view user role assignments within a unit,Read,RoleAssignment,GET,/roleAssignments,TRUE,
+assign staff role,assign staff roles other than unit/collection manager to users within a unit,Update,RoleAssignment,POST,/roleAssignments,FALSE,"Only administrators, unit managers, and collection managers and can assign roles to staff. This is a hardcoded permission and cannot be configured."
+assign collection manager,assign collection manager role to users within a unit,Update,RoleAssignment_CollectionManager,POST,/roleAssignments/collectionManager,FALSE,Only administrators and unit managers assign the collection manager role. This is a hardcoded permission and cannot be configured.
+assign unit manager,assign unit manager role to users within a unit,Update,RoleAssignment_UnitManager,POST,/roleAssignments/unitManager,FALSE,Only administrators can assign the unit manager role. This is a hardcoded permission and cannot be configured.

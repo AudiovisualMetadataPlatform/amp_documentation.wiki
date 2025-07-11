@@ -1,0 +1,83 @@
+digraph workflow {
+  node [
+	margin = 0,
+	fontsize = 8,
+	fontname = "Helvetica",
+	shape = "rectangle",
+  style="filled"
+
+	];
+  edge [
+	margin = 0,
+	fontsize = 8,
+	fontname = "Helvetica",
+	arrowsize = 0.75,
+	colorscheme = "set312",
+	penwidth = 2,
+	];
+  graph [
+	 labelloc = t,
+	 fontsize = 12,
+	 fontname = "Helvetica",
+	 rankdir = "TB",
+	 ];
+
+  label = "AMP System Architecture\nOct 3, 2023";
+  colorscheme=set312;
+  database [label="Database", shape="cylinder", style="filled", color=cyan];
+
+  ui [label="UI", color=gray];
+  ui -> rest_backend [color=1, label="UI-1"];
+
+  external_systems -> rest_backend [color=1, label="ES-1"];
+  external_systems [label="External\nSystems", color=cyan];
+
+  rest_backend [label="REST Backend", color=gray];
+  rest_backend -> amp_files [label="RB-1", color=3];
+  rest_backend -> galaxy_files [label="RB-2", color=3];
+  rest_backend -> galaxy [label="RB-3", color=1];
+  rest_backend -> database [label="RB-4", color=4];
+  rest_backend -> eval [label="RB-5", color=5];
+
+  amp_files [label="AMP Files", color=cyan];
+
+  galaxy [label="Galaxy", color=cyan];
+  galaxy -> mgm [label="GA-1", color=5];  
+  galaxy -> galaxy_database [label="GA-2", color=4];
+  galaxy -> galaxy_files [color=3, label="GA-3"];
+
+  galaxy_files [label="Galaxy\nFiles", color=cyan]
+  galaxy_database [label="Galaxy\nDatabase", color="cyan", shape="cylinder"];
+  
+  mgm [label="MGM", color=gray];
+  mgm -> galaxy_files [label="MG-1", color=3];
+
+  eval [label="Evaluation\nTools", color=gray];
+  eval -> galaxy_files [color=3, label="EV-1"];
+  eval -> amp_files [color=3, label="EV-2"];
+
+  subgraph cluster_Legend {
+    node [
+      colorscheme=set312;
+      shape="rectangle",
+      style="rounded,filled"
+    ]
+    label="Protocols";
+    rest [label="REST", color=1];
+    posix [label="POSIX", color=3];
+    db [label="DB Native", color=4];
+    app [label="Application\nSpecific", color=5];
+  }
+  galaxy_files -> app [style="invis"];
+
+  subgraph cluster_Source {
+    node [
+      shape="rectangle",
+      style="rounded,filled"
+    ]
+    label="Who's building this thing";
+    internal [label="Internal", color=gray];
+    external [label="External", color=cyan];    
+  }
+  galaxy_files ->internal [style="invis"];
+}

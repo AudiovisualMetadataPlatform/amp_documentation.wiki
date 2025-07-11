@@ -1,0 +1,53 @@
+roleName,actionName
+AMP Admin,create unit
+Unit Viewer,view unit
+Unit Manager,edit unit
+AMP Admin,delete unit
+Collection Manager,create collection
+Unit Viewer,view collection
+Collection Staff,edit collection
+Collection Manager,activate collection
+Collection Manager,delete collection
+Collection Helper,create item
+Unit Viewer,view item
+Collection Helper,edit item
+Collection Staff,delete item
+Collection Helper,add content file
+Unit Viewer,view content file
+Collection Staff,play  content file
+Collection Helper,edit content file
+Collection Staff,delete  content file
+Collection Staff,add supplement
+Unit Viewer,view supplement
+Collection Staff,edit supplement
+Collection Staff,move supplement
+Collection Staff,delete  supplement
+Collection Helper,run unrestricted workflow
+Collection Staff,run restricted workflow
+Collection Helper,view workflow result
+Collection Staff,view workflow result output
+Collection Helper,edit workflow result
+Collection Staff,delete workflow result
+Collection Manager,create workflow
+Unit Viewer,view workflow
+Collection Manager,edit workflow
+Collection Manager,restrict workflow
+Collection Manager,delete workflow
+Collection Helper,create bundle
+Unit Viewer,view bundle
+Collection Helper,edit bundle
+Collection Staff,delete bundle
+Collection Staff,ingest batch
+Collection Staff,retrieve bag
+Collection Staff,deliver bag
+Collection Staff,run evaluation
+Collection Staff,view evaluation
+Collection Manager,view user
+AMP Admin,approve user
+Unit Viewer,view permission
+AMP Admin,config global permission
+Unit Manager,config unit permission
+Collection Staff,view role assignment
+Collection Manager,assign staff role
+Unit Manager,assign collection manager
+AMP Admin,assign unit manager
