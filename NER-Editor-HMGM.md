@@ -34,7 +34,7 @@ uploaded as an intermediary file
     in AMP JSON format corrected
 
 
-**NER Editor in AMP**
+## **NER Editor in AMP** ##
 
 #### Avalon Timeliner <a id='NEREditorHMGM-AvalonTimeliner'></a>
 
