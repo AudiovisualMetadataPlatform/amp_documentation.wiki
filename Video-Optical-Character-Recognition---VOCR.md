@@ -324,11 +324,14 @@ as they're adding metadata to the records. 
 
 ![](images/icons/bullet_blue.gif)
 [VOCR1.png](attachments/711721895/711722325.png) (image/png)
+
 ![](images/icons/bullet_blue.gif)
 [VOCR2.png](attachments/711721895/712933926.png) (image/png)
+
 ![](images/icons/bullet_blue.gif) [Screen Shot
 2022-10-06 at 8.09.07 PM.png](attachments/711721895/712935198.png)
 (image/png)
+
 ![](images/icons/bullet_blue.gif) [Screen Shot
 2022-10-06 at 8.22.58 PM.png](attachments/711721895/712935199.png)
 (image/png)
