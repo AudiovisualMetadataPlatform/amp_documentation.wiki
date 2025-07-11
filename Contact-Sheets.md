@@ -30,7 +30,7 @@ depending on how frames are extracted:
 -   **amp_faces**: AMP Facial Recognition JSON to create frames
     from, **required for Contact Sheet by Face**
 
-## **Output Formats ** <a id='ContactSheets-OutputFormats'></a>
+## **Output Formats** <a id='ContactSheets-OutputFormats'></a>
 
 -   **contact_sheet**: Image file (PNG) containing the thumbnails of
     extracted frames from the video
