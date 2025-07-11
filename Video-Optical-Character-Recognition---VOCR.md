@@ -28,19 +28,18 @@ Video file
 
 ## **Output Formats** <a id='VideoOpticalCharacterRecognitionVOCR-OutputFormats'></a>
 
--   [*amp_vocr*: VOCR texts, timestamps, and bounding coordinates  in
-    AMP JSON format (see below)]
--   [*amp_vocr_dedupe*: VOCR output in AMP JSON format with same or
+-   *amp_vocr*: VOCR texts, timestamps, and bounding coordinates  in
+    AMP JSON format (see below)
+-   *amp_vocr_dedupe*: VOCR output in AMP JSON format with same or
     similar text from consecutive frames
-    deduplicated]
--   [*amp_vocr_csv*: VOCR output from AMP JSON in CSV format, suitable
-    for opening in a spreadsheet\
-    ]
--   [*azure_video_index*: Raw output from Azure Video Indexer containing
-    VOCR data]
--   [*azure_artifact_ocr*: Raw output from Azure Video Indexer
+    deduplicated
+-   *amp_vocr_csv*: VOCR output from AMP JSON in CSV format, suitable
+    for opening in a spreadsheet
+-   *azure_video_index*: Raw output from Azure Video Indexer containing
+    VOCR data
+-   *azure_artifact_ocr*: Raw output from Azure Video Indexer
     containing detailed bounding coordinates for VOCR
-    output]
+    output
 
 **MGMs in AMP**
 
@@ -76,7 +75,7 @@ Parameters: 
     default. Checked outputs will display the workflow step and output
     in the dashboard when \"[Show Relevant Results Only\" is turned
     on.] See [Tips for Creating a
-    Workflow](Tips-for-Creating-a-Workflow){rel="nofollow"} for
+    Workflow](Tips-for-Creating-a-Workflow) for
     an explanation of what each output option means.
 -   **Azure Video Indexer** does not work well on black and white video
     and will usually generate an error. Try using **Tesseract Video
@@ -171,14 +170,13 @@ ground truth data and MGM data are also listed.
 
 Example:
 
-  ------------------ ---------- ----------- ----------------
-  text               gt_count   mgm_count   comparison
-  INTERNATIONAL      1          1           true positive
-  FILM BUREAU INC.   1          1           true positive
-  presents           1          0           false negative
-  present            0          1           false positive
-  Journey            1          1           true positive
-  ------------------ ---------- ----------- ----------------
+| text               | gt_count | mgm_count | comparison     |
+|--------------------|----------|-----------|----------------|
+| INTERNATIONAL      | 1        | 1         | true positive  |
+| FILM BUREAU INC.   | 1        | 1         | true positive  |
+| presents           | 1        | 0         | false negative |
+| present            | 0        | 1         | false positive |
+| Journey            | 1        | 1         | true positive  |
 
 #### Creating Ground Truth <a id='VideoOpticalCharacterRecognitionVOCR-CreatingGroundTruth'></a>
 
@@ -215,14 +213,13 @@ ground truth data and MGM data are also listed.
 
 Example:
 
-  ------------------ ---------- ----------- ----------------
-  text               gt_count   mgm_count   comparison
-  INTERNATIONAL      3          2           true positive
-  FILM BUREAU INC.   3          2           true positive
-  presents           1          0           false negative
-  present            0          1           false positive
-  Journey            3          4           true positive
-  ------------------ ---------- ----------- ----------------
+| text               | gt_count | mgm_count | comparison     |
+|--------------------|----------|-----------|----------------|
+| INTERNATIONAL      | 3        | 2         | true positive  |
+| FILM BUREAU INC.   | 3        | 2         | true positive  |
+| presents           | 1        | 0         | false negative |
+| present            | 0        | 1         | false positive |
+| Journey            | 3        | 4         | true positive  |
 
 #### Creating Ground Truth <a id='VideoOpticalCharacterRecognitionVOCR-CreatingGroundTruth.1'></a>
 
@@ -257,38 +254,35 @@ as they're adding metadata to the records. 
 
 ## **AMP JSON Output** <a id='VideoOpticalCharacterRecognitionVOCR-AMPJSONOutput'></a>
 
-  ----------------------------------------- ---------------------------------- ---------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  **Element**                               **Datatype**                       **Obligation**   **Definition**
-  media                                     object                             required         Wrapper for metadata about the source media file.
-  media.filename                            string                             required         Filename of the source file.
-  media.duration                            string                             required         The duration of the source file.
-  media.frameRate                           number                             required         The frame rate of the video, in FPS.
-  media.numFrames                           number                             required         The number of frames in the video.
-  media.resolution                          object                             required         Resolution of the video.
-  media.resolution.width                    number                             required         Width of the frame, in pixels.
-  media.resolution.height                   number                             required         Height of the frame, in pixels.
-  frames                                    array                              required         List of frames containing text.
-  frames\[\*\]                              object                             optional         A frame containing text.
-  frames\[\*\].start                        string (s.fff)                     required         Time of the frame, in seconds.
-  frames\[\*\].objects                      list                               required         List of instances in the frame containing text.
-  frames\[\*\].objects\[\*\]                object                             required         An instance in the frame containing text.
-  frames\[\*\].objects\[\*\].text           string                             required         The text within the instance.
-  frames\[\*\].objects\[\*\].language       string                             optional         The language of the detected text, (in [localized ISO 639-1](https://en.wikipedia.org/wiki/Language_localisation) code, ex. "en-US").
-  frames\[\*\].objects\[\*\].score          object                             optional         A confidence or relevance score for the text.
-  frames\[\*\].objects\[\*\].score.type     string (confidence \| relevance)   required         The type of score, confidence or relevance. 
-  frames\[\*\].objects\[\*\].score.value    number                             required         The score value, typically a number in the range of 0-1.
-  frames\[\*\].objects\[\*\].vertices       object                             required         The top left (xmin, ymin) and bottom right (xmax, ymax) relative bounding coordinates.
-  frames\[\*\]objects\[\*\].vertices.xmin   number                             required         The top left x coordinate.
-  frames\[\*\]objects\[\*\].vertices.ymin   number                             required         The top left y coordinate.
-  frames\[\*\]objects\[\*\].vertices.xmax   number                             required         The bottom right x coordinate.
-  frames\[\*\]objects\[\*\].vertices.ymax   number                             required         The bottom right y coordinate.
-  ----------------------------------------- ---------------------------------- ---------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
+| **Element**                               | **Datatype**                       | **Obligation** | **Definition**                                                                                                                                              |
+|-------------------------------------------|------------------------------------|----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| media                                     | object                             | required       | Wrapper for metadata about the source media file.                                                                                                            |
+| media.filename                            | string                             | required       | Filename of the source file.                                                                                                                                |
+| media.duration                            | string                             | required       | The duration of the source file.                                                                                                                            |
+| media.frameRate                           | number                             | required       | The frame rate of the video, in FPS.                                                                                                                        |
+| media.numFrames                           | number                             | required       | The number of frames in the video.                                                                                                                          |
+| media.resolution                          | object                             | required       | Resolution of the video.                                                                                                                                    |
+| media.resolution.width                    | number                             | required       | Width of the frame, in pixels.                                                                                                                              |
+| media.resolution.height                   | number                             | required       | Height of the frame, in pixels.                                                                                                                             |
+| frames                                    | array                              | required       | List of frames containing text.                                                                                                                             |
+| frames[\*]                                | object                             | optional       | A frame containing text.                                                                                                                                    |
+| frames[\*].start                          | string (s.fff)                     | required       | Time of the frame, in seconds.                                                                                                                              |
+| frames[\*].objects                        | list                               | required       | List of instances in the frame containing text.                                                                                                             |
+| frames[\*].objects[\*]                    | object                             | required       | An instance in the frame containing text.                                                                                                                   |
+| frames[\*].objects[\*].text               | string                             | required       | The text within the instance.                                                                                                                               |
+| frames[\*].objects[\*].language           | string                             | optional       | The language of the detected text, (in [localized ISO 639-1](https://en.wikipedia.org/wiki/Language_localisation) code, ex. "en-US").                       |
+| frames[\*].objects[\*].score              | object                             | optional       | A confidence or relevance score for the text.                                                                                                               |
+| frames[\*].objects[\*].score.type         | string (confidence \| relevance)   | required       | The type of score, confidence or relevance.                                                                                                                 |
+| frames[\*].objects[\*].score.value        | number                             | required       | The score value, typically a number in the range of 0-1.                                                                                                    |
+| frames[\*].objects[\*].vertices           | object                             | required       | The top left (xmin, ymin) and bottom right (xmax, ymax) relative bounding coordinates.                                                                     |
+| frames[\*].objects[\*].vertices.xmin      | number                             | required       | The top left x coordinate.                                                                                                                                  |
+| frames[\*].objects[\*].vertices.ymin      | number                             | required       | The top left y coordinate.                                                                                                                                  |
+| frames[\*].objects[\*].vertices.xmax      | number                             | required       | The bottom right x coordinate.                                                                                                                              |
+| frames[\*].objects[\*].vertices.ymax      | number                             | required       | The bottom right y coordinate.                                                                                                                              |
 
 ### Sample output <a id='VideoOpticalCharacterRecognitionVOCR-Sampleoutput'></a>
 
-**Sample Output**[[ ][Expand
-source]][]
+**Sample Output**
 
 ``` 
 {
@@ -329,15 +323,15 @@ source]][]
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 
 ![](images/icons/bullet_blue.gif)
-[VOCR1.png](attachments/711721895/711722325.png) (image/png)\
+[VOCR1.png](attachments/711721895/711722325.png) (image/png)
 ![](images/icons/bullet_blue.gif)
-[VOCR2.png](attachments/711721895/712933926.png) (image/png)\
+[VOCR2.png](attachments/711721895/712933926.png) (image/png)
 ![](images/icons/bullet_blue.gif) [Screen Shot
 2022-10-06 at 8.09.07 PM.png](attachments/711721895/712935198.png)
-(image/png)\
+(image/png)
 ![](images/icons/bullet_blue.gif) [Screen Shot
 2022-10-06 at 8.22.58 PM.png](attachments/711721895/712935199.png)
-(image/png)\
+(image/png)
 
 Document generated by Confluence on Feb 25, 2025 10:39
 
