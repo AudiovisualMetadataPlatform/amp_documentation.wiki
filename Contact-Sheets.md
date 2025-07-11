@@ -35,7 +35,7 @@ depending on how frames are extracted:
 -   **contact_sheet**: Image file (PNG) containing the thumbnails of
     extracted frames from the video
 
-**MGMs in AMP**
+## **MGMs in AMP** ##
 
 The MGMs can be invoked from Galaxy UI as other tools. Users needs to
 supply the input video file plus some AMP JSON result files or frame
