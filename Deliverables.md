@@ -6,7 +6,7 @@
 # Deliverables <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
 
-[[[![](attachments/683706304/683707191.png)]]]
+![](attachments/683706304/683707191.png)
 
 [The Deliverables page allows users to toggle whether or not a given
 output is placed in an export bag to be delivered to another system.
