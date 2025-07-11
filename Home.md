@@ -26,9 +26,9 @@ AVP.
 partners had embarked upon various initiatives investigating audiovisual
 description. In 2015, IU and AVP investigated models and developed a
 strategy for high-throughput description of audiovisual materials that
-are being digitized as part of IU's ][Media
+are being digitized as part of IU's [Media
 Digitization and Preservation
-Initiative](https://mdpi.iu.edu/)[ (MDPI).]
+Initiative](https://mdpi.iu.edu/)(MDPI).
 
 ## Getting Started with AMP <a id='AMP:AudiovisualMetadataPlatform-GettingStartedwithAMP'></a>
 
@@ -46,13 +46,13 @@ the project, how to install the application, and a recorded demo.
     Narrative](attachments/683706341/683706865.pdf) (2018-2021)
 -   [Audiovisual Metadata Platform (AMP) Planning Project: Progress
     Report and Next
-    Steps](http://hdl.handle.net/2022/21982). 2018. [Dunn, Jon
-    W.]; [Hardesty, Juliet
-    L.]; [Clement,
-    Tanya]; [Lacinak,
-    Chris]; [Rudersdorf,
-    Amy]
--   [IU Press Release, November 1, 2018: ][IU
+    Steps](http://hdl.handle.net/2022/21982). 2018. Dunn, Jon
+    W.; Hardesty, Juliet
+    L.; Clement,
+    Tanya; Lacinak,
+    Chris; Rudersdorf,
+    Amy
+-   IU Press Release, November 1, 2018: [IU
     Libraries receives \$1.2 million grant to develop ability to search
     digitized audiovisual
     files](https://news.iu.edu/stories/2018/11/iub/releases/01-libraries-receives-mellon-grant-to-search-digitized-audiovisual-files.html)
@@ -69,10 +69,8 @@ the project, how to install the application, and a recorded demo.
 ## Technical Information <a id='AMP:AudiovisualMetadataPlatform-TechnicalInformation'></a>
 
 -   [GitHub
-    Repositori](https://github.com/audiovisualmetadataplatform)[es](https://github.com/audiovisualmetadataplatform)
-
+    Repositories](https://github.com/audiovisualmetadataplatform)
 -   [Metadata Generation Mechanisms](MGMs-Metadata-Generation-Mechanisms)
-
 -   [Documentation](Documentation)
 
 ## Partners and Funders <a id='AMP:AudiovisualMetadataPlatform-PartnersandFunders'></a>
@@ -85,21 +83,21 @@ the project, how to install the application, and a recorded demo.
 
 ![](images/icons/bullet_blue.gif)
 [amp_horizontal_bw.png](attachments/683706341/683706869.png)
-(image/png)\
+(image/png)
 ![](images/icons/bullet_blue.gif)
 [amp_horizontal_bw.png](attachments/683706341/683706863.png)
-(image/png)\
+(image/png)
 ![](images/icons/bullet_blue.gif) [AMPPD proposal
 narrative public version.pdf](attachments/683706341/683706865.pdf)
-(application/pdf)\
+(application/pdf)
 ![](images/icons/bullet_blue.gif) [DLF
 2018.pdf](attachments/683706341/683706841.pdf) (application/pdf)\
 ![](images/icons/bullet_blue.gif) [CNI Spring 2018
 AMP Presentation.pdf](attachments/683706341/683706844.pdf)
-(application/pdf)\
+(application/pdf)
 ![](images/icons/bullet_blue.gif) [AMIA 2017 AMP
 Presentation.pdf](attachments/683706341/683706853.pdf)
-(application/pdf)\
+(application/pdf)
 ![](images/icons/bullet_blue.gif)
 [iu.jpg](attachments/683706341/683706859.jpg) (image/jpeg)\
 ![](images/icons/bullet_blue.gif)
@@ -110,7 +108,7 @@ Presentation.pdf](attachments/683706341/683706853.pdf)
 [ut.jpg](attachments/683706341/683706855.jpg) (image/jpeg)\
 ![](images/icons/bullet_blue.gif)
 [AVP_logo_transparent.png](attachments/683706341/683706867.png)
-(image/png)\
+(image/png)
 ![](images/icons/bullet_blue.gif)
 [mellon.jpg](attachments/683706341/683707088.jpg) (image/jpeg)\
 ![](images/icons/bullet_blue.gif)
