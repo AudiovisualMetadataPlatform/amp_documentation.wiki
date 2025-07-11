@@ -121,37 +121,34 @@ Notes:
 
 **Summary:** 
 
-  ----------------------------------------- ---------------------------------- ---------------- ----------------------------------------------------------------------------------------
-  **Element**                               **Datatype**                       **Obligation**   **Definition**
-  media                                     object                             required         Wrapper for metadata about the source media file.
-  media.filename                            string                             required         Filename of the source file.
-  media.duration                            string                             required         The duration of the source file.
-  media.frameRate                           number                             required         The frame rate of the video, in FPS.
-  media.numFrames                           number                             required         The number of frames in the video.
-  media.resolution                          object                             required         Resolution of the video.
-  media.resolution.width                    number                             required         Width of the frame, in pixels.
-  media.resolution.height                   number                             required         Height of the frame, in pixels.
-  frames                                    array                              required         List of frames containing identified faces.
-  frames\[\*\]                              object                             optional         A frame containing an identified face.
-  frames\[\*\].start                        string (s.fff)                     required         Time of the frame, in seconds.
-  frames\[\*\].objects                      list                               required         List of bounding boxes in the frame containing identified faces.
-  frames\[\*\].objects\[\*\]                object                             required         A bounding box in the frame containing an identified face.
-  frames\[\*\].objects\[\*\].name           string                             required         The name of the face within the bounding box.
-  frames\[\*\].objects\[\*\].score          object                             optional         A confidence or relevance score for the face.
-  frames\[\*\].objects\[\*\].score.type     string (confidence \| relevance)   required         The type of score, confidence or relevance. 
-  frames\[\*\].objects\[\*\].score.value    number                             required         The score value, typically a number in the range of 0-1.
-  frames\[\*\].objects\[\*\].vertices       object                             optional         The top left (xmin, ymin) and bottom right (xmax, ymax) relative bounding coordinates.
-  frames\[\*\]objects\[\*\].vertices.xmin   number                             required         The top left x coordinate.
-  frames\[\*\]objects\[\*\].vertices.ymin   number                             required         The top left y coordinate.
-  frames\[\*\]objects\[\*\].vertices.xmax   number                             required         The bottom right x coordinate.
-  frames\[\*\]objects\[\*\].vertices.ymax   number                             required         The bottom right y coordinate.
-  ----------------------------------------- ---------------------------------- ---------------- ----------------------------------------------------------------------------------------
+| **Element**                             | **Datatype**                       | **Obligation** | **Definition**                                                                 |
+|----------------------------------------|------------------------------------|----------------|---------------------------------------------------------------------------------|
+| media                                  | object                             | required       | Wrapper for metadata about the source media file.                              |
+| media.filename                         | string                             | required       | Filename of the source file.                                                   |
+| media.duration                         | string                             | required       | The duration of the source file.                                               |
+| media.frameRate                        | number                             | required       | The frame rate of the video, in FPS.                                           |
+| media.numFrames                        | number                             | required       | The number of frames in the video.                                             |
+| media.resolution                       | object                             | required       | Resolution of the video.                                                       |
+| media.resolution.width                 | number                             | required       | Width of the frame, in pixels.                                                 |
+| media.resolution.height                | number                             | required       | Height of the frame, in pixels.                                                |
+| frames                                 | array                              | required       | List of frames containing identified faces.                                    |
+| frames[*]                              | object                             | optional       | A frame containing an identified face.                                         |
+| frames[*].start                        | string (s.fff)                     | required       | Time of the frame, in seconds.                                                 |
+| frames[*].objects                      | list                               | required       | List of bounding boxes in the frame containing identified faces.               |
+| frames[*].objects[*]                   | object                             | required       | A bounding box in the frame containing an identified face.                     |
+| frames[*].objects[*].name              | string                             | required       | The name of the face within the bounding box.                                  |
+| frames[*].objects[*].score             | object                             | optional       | A confidence or relevance score for the face.                                  |
+| frames[*].objects[*].score.type        | string (confidence \| relevance)   | required       | The type of score, confidence or relevance.                                    |
+| frames[*].objects[*].score.value       | number                             | required       | The score value, typically a number in the range of 0-1.                       |
+| frames[*].objects[*].vertices          | object                             | optional       | The top left (xmin, ymin) and bottom right (xmax, ymax) relative bounding coordinates.  |
+| frames[*].objects[*].vertices.xmin     | number                             | required       | The top left x coordinate.                                                     |
+| frames[*].objects[*].vertices.ymin     | number                             | required       | The top left y coordinate.                                                     |
+| frames[*].objects[*].vertices.xmax     | number                             | required       | The bottom right x coordinate.                                                 |
+| frames[*].objects[*].vertices.ymax     | number                             | required       | The bottom right y coordinate.                                                 |
 
 ### Sample output <a id='FacialRecognition-Sampleoutput'></a>
 
-**Sample Output**[[ ][Expand
-source]][]
-
+**Sample Output**
 ``` 
 {
     "media": {
