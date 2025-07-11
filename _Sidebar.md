@@ -1,4 +1,4 @@
-### AMP: Audiovisual Metadata Platform
+### [AMP: Audiovisual Metadata Platform](Home)
 - [Getting Started with AMP](Getting-Started-with-AMP)
 - [Our Team](Our-Team)
 - [Release Notes]
