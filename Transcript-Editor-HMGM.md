@@ -18,24 +18,21 @@ generated transcripts. 
 
 ## **Inputs** <a id='TranscriptEditorHMGM-Inputs'></a>
 
-Video or audio file
-
-*amp_transcript* file (or one of its variations:
-*amp_transcript_adjusted, amp_transcript_aligned*)
+- Video or audio file
+- *amp_transcript* file (or one of its variations: *amp_transcript_adjusted, amp_transcript_aligned*)
 
 ## **Output Formats** <a id='TranscriptEditorHMGM-OutputFormats'></a>
 
-*DraftJS_Uncorrected* -- the transcript is converted to this format so
+- *DraftJS_Uncorrected* -- the transcript is converted to this format so
 that the BBC Transcript Editor can work with it.\
-*DraftJS_Corrected* -- the BBC Transcript Editor delivers the corrected
+- *DraftJS_Corrected* -- the BBC Transcript Editor delivers the corrected
 script in the DraftJS format, which AMP converts to the AMP JSON
 transcript format.
+- *amp_transcript_corrected* -- the AMP JSON transcript with corrections
+made by the user.
 
-[*amp_transcript_corrected* -- the AMP JSON transcript with corrections
-made by the user.\
-]
 
-**MGMs in AMP**
+## **MGMs in AMP** ##
 
 #### BBC React Transcript Editor <a id='TranscriptEditorHMGM-BBCReactTranscriptEditor'></a>
 
