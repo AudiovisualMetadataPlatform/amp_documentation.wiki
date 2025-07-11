@@ -23,7 +23,7 @@ and relevance score (if offered by the tool).
 
 ## **Inputs** <a id='NEREditorHMGM-Inputs'></a>
 
-*amp_transcript* file (or one of its variations:
+- *amp_transcript* file (or one of its variations:
 *amp_transcript_adjusted, amp_transcript_aligned, *or*
 amp_transcript_corrected*) from a Speech-to-text MGM or a text file
 uploaded as an intermediary file
