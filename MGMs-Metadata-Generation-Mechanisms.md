@@ -9,46 +9,46 @@
 
 ### Audio and Text <a id='MGMs(MetadataGenerationMechanisms)-AudioandText'></a>
 
-1.  [Speech-to-text](Speech-to-Text){rel="nofollow"}
+1.  [Speech-to-text](Speech-to-Text)
     1.  AWS Transcribe
     2.  Whisper
 2.  [Forced
-    Alignment](Forced-Alignment){rel="nofollow"}
+    Alignment](Forced-Alignment)
     1.  Gentle
 3.  [Named Entity
     Recognition](Named-Entity-Recognition---NER)
     1.  AWS Comprehend
     2.  SpaCy
 4.  [Vocabulary
-    Tagging](https://uisapp2.iu.edu/confluence-prd/pages/viewpage.action?pageId=712934028){rel="nofollow"}
+    Tagging](Vocabulary-Tagging)
 5.  [Audio
-    Segmentation](Audio-Segmentation){rel="nofollow"}
+    Segmentation](Audio-Segmentation)
     1.  INA Speech Segmenter
 6.  [Applause
-    Detection](Applause--Detection){rel="nofollow"}
+    Detection](Applause--Detection)
     1.  Acoustic Classification Segmentation
 
 ### Video <a id='MGMs(MetadataGenerationMechanisms)-Video'></a>
 
 1.  [Video
-    OCR](https://uisapp2.iu.edu/confluence-prd/pages/viewpage.action?pageId=711721895){rel="nofollow"}
+    OCR](Video-Optical-Character-Recognition---VOCR)
     1.  MS Azure Video Indexer
     2.  Tesseract-FFMPEG
 2.  [Shot
-    Detection](Shot-Detection){rel="nofollow"}
+    Detection](Shot-Detection)
     1.  MS Azure Video Indexer
     2.  PyScenedetect
 3.  [Facial
-    Recognition](Facial-Recognition){rel="nofollow"}
+    Recognition](Facial-Recognition)
     1.  Python face_recognition
 
 ## Other Documentation <a id='MGMs(MetadataGenerationMechanisms)-OtherDocumentation'></a>
 
 [Evaluation
-Criteria](Evaluation-Criteria){rel="nofollow"}
+Criteria](Evaluation-Criteria)
 
 [Evaluation
-Template](MGM-Evaluation-Template){rel="nofollow"}
+Template](MGM-Evaluation-Template)
 
 
 
