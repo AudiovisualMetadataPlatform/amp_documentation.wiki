@@ -3,7 +3,6 @@
 - [Our Team](Our-Team)
 - [Release Notes]
 ### [Documentation](Documentation)
-  - [Presentations & Demos](Presentations-and-Demos)
   - [AMP Presentations](AMP-Presentations)
   - [Demos and Meeting Recordings](Demos-and-Meeting-Recordings)
   - [AMP User Guide](AMP-User-Guide)
@@ -38,7 +37,6 @@
     - [NER Editor HMGM](NER-Editor-HMGM)
     - [Azure Video Indexer](Azure-Video-Indexer)
     - [Contact Sheets](Contact-Sheets)
-    - [Extract Audio](Extract-Audio)
   - [Transferring files to the AMP Dropbox (IU only)](Transferring-files-to-the-AMP-Dropbox--IU-only-)
   - [Supplemental Files in Workflows](Supplemental-Files-in-Workflows)
 ### [For System Administrators](For-System-Administrators)
