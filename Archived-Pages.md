@@ -19,6 +19,7 @@
     - [MGM - Video OCR](MGM---Video-OCR)
     - [MGM - Vocabulary Tagging.](MGM---Vocabulary-Tagging.)
   - [Storage Manager Filesystem Layout](Storage-Manager-Filesystem-Layout)
+  - [AMP Project Assistant](Audiovisual-Metadata-Platform--AMP--Project-Assistant)
 
 
 
