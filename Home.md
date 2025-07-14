@@ -75,12 +75,14 @@ the project, how to install the application, and a recorded demo.
 
 ## Partners and Funders <a id='AMP:AudiovisualMetadataPlatform-PartnersandFunders'></a>
 
-![](attachments/683706341/696451230.png)
+<img src="attachments/683706341/696451230.png" width="300" alt="Mellon Foundation logo">
 
 <img src="attachments/683706341/683706859.jpg" width="300" alt="Indiana University logo">
-<img src="attachments/683706341/696451230.png" width="300" alt="Mellon Foundation logo">
+
 <img src="attachments/683706341/683706855.jpg" width="300" alt="University of Texas at Austin logo">
+
 <img src="attachments/683706341/683706867.png" width="300" alt="AVP logo">
+
 <img src="attachments/683706341/683706861.jpg" alt="New York Public Library logo">
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
