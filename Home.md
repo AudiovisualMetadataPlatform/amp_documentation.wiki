@@ -81,9 +81,9 @@ the project, how to install the application, and a recorded demo.
 
 <img src="attachments/683706341/683706855.jpg" width="300" alt="University of Texas at Austin logo">
 
-<img src="attachments/683706341/683706867.png" width="300" alt="AVP logo">
+<img src="attachments/683706341/683706867.png" height="200" alt="AVP logo">
 
-<img src="attachments/683706341/683706861.jpg" alt="New York Public Library logo">
+<img src="attachments/683706341/683706861.jpg" height="200" alt="New York Public Library logo">
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 
