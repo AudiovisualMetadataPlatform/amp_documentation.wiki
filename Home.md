@@ -77,7 +77,8 @@ the project, how to install the application, and a recorded demo.
 
 ![](attachments/683706341/696451230.png)
 
-![](attachments/683706341/683706859.jpg)![](attachments/683706341/683706855.jpg)![](attachments/683706341/683706867.png)![](attachments/683706341/683706861.jpg)
+<img src="attachments/683706341/696451230.png" width="300">
+![](attachments/683706341/683706855.jpg)![](attachments/683706341/683706867.png)![](attachments/683706341/683706861.jpg)
 
 ## Attachments: <a id='attachments .pageSectionTitle'></a>
 
