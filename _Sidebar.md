@@ -1,7 +1,7 @@
 ### [AMP: Audiovisual Metadata Platform](Home)
 - [Getting Started with AMP](Getting-Started-with-AMP)
 - [Our Team](Our-Team)
-- [Release Notes]
+- [Release Notes](Release-Notes)
 ### [Documentation](Documentation)
   - [AMP Presentations](AMP-Presentations)
   - [Demos and Meeting Recordings](Demos-and-Meeting-Recordings)
