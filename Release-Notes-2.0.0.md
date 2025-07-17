@@ -1,4 +1,3 @@
-Release Notes 2.0.0
 
 This major release involves significant infrastructure upgrades for the AMP UI, moving to Node 22 and Vue 3. Functional improvements included adding the ability to delete all entities in the AMP user interface, moving the Task Manager settings from the Collection to the Unit level, and improving item search functionality.
 
