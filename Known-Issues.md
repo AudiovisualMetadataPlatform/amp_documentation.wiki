@@ -5,6 +5,25 @@
 
 # Known Issues <a id='title-text'></a> <a id='title-heading .pagetitle'></a>
 
+## Release 2.0.0
+
+**Resolves** several issues:
+
+-   Search
+    -   When selecting an item from the first item search submitted in a
+        session if user has not select a unit under Content → Navigation
+        returns a blank item. Simply refresh the page or perform the
+        search again to get the proper result. (AMP-2826)
+    -   Item Search requires exact phrase match to return items and does
+        not ignore punctuation. (AMP-2828 and AMP-2444)
+-   Items
+    -   Error if user clicks button to create an item immediately after
+        creating a new collection; need to refresh the page (AMP-2848)
+    -   Editing the content file label or description on the item page
+        does not save properly. Instead, edit these details on the
+        content file page. (AMP-2939)
+-   Deletion
+    -   Items and workflows cannot be deleted from the user interface.
 
 ## Release 1.0.1 <a id='KnownIssues-Release1.0.1'></a>
 
