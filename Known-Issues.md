@@ -25,6 +25,8 @@
 -   Deletion
     -   Items and workflows cannot be deleted from the user interface.
 
+Other known issues from Release 1.0.0 remain.
+
 ## Release 1.0.1 <a id='KnownIssues-Release1.0.1'></a>
 
 **Resolves** several issues:
