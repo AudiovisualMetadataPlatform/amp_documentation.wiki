@@ -6,7 +6,7 @@ Code commits for this major release impact multiple AudiovisulMetadataPlatform r
 
 Major issues in this release include:
 
-| Summary                                                                 | Key       |
+| Summary                                                                 | Issue Key       |
 |-------------------------------------------------------------------------|-----------|
 | HMGM Integration with Trello                                            | AMP-2495  |
 | Update gentle/gentle_forced_alignment_txt.py MGM to match MGM re-factoring | AMP-3230  |
